@@ -5,7 +5,7 @@ Python loader, coverage report and schema checks for the open sample of 5,000 st
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24821445.svg)](https://doi.org/10.5281/zenodo.24821445)
 
 | Copy | Link |
-|:|:|
+|:---|:---|
 | Zenodo (DOI) | [10.5281/zenodo.24821445](https://doi.org/10.5281/zenodo.24821445) |
 | Hugging Face | [Hugging Face dataset](https://huggingface.co/datasets/SpecStreamAI/us-global-retail-store-locations-2026) |
 | Kaggle | [Kaggle dataset](https://www.kaggle.com/datasets/specstream/us-global-retail-store-locations-2026) |
