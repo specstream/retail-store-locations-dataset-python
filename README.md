@@ -8,7 +8,7 @@ Python loader, coverage report and schema checks for the open sample of 5,000 st
 |:|:|
 | Zenodo (DOI) | [10.5281/zenodo.24821445](https://doi.org/10.5281/zenodo.24821445) |
 | Hugging Face | [Hugging Face dataset](https://huggingface.co/datasets/SpecStreamAI/us-global-retail-store-locations-2026) |
-| Kaggle | [Kaggle dataset](https://www.kaggle.com/datasets/specstream/us-global-retail-store-locations-2026) and [store density notebook](https://www.kaggle.com/code/specstream/us-global-retail-store-locations-2026-eda) |
+| Kaggle | [Kaggle dataset](https://www.kaggle.com/datasets/specstream/us-global-retail-store-locations-2026) |
 | Full lists | [US store locations](https://specstream.ai/data/store-locations) and [global store locations](https://specstream.ai/data/global-store-locations) on SpecStream |
 
 ## Quick start
@@ -33,7 +33,7 @@ print(df[df.country_code == "US"].groupby("region").size().sort_values().tail(10
 
 `brand`, `address`, `city`, `region`, `postal_code`, `country`, `country_code`, `latitude`, `longitude`, `opening_hours`, `category`, `brand_wikidata_id`, `source_url`, `specstream_list_url`.
 
-Coordinates are filled for the rows outside the US. `source_url` is the brand's own public store page where one exists. `specstream_list_url` points at the full list for that chain.
+Coordinates are filled for the rows outside the US. `source_url` is a public page for the store, on the brand's own site for most chains. `specstream_list_url` points at the full list for that chain.
 
 ## What the checks prove
 
